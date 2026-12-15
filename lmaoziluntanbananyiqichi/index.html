@@ -1,0 +1,1000 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>绿帽子论坛_情感倾诉社区_婚恋信任答疑</title>
+<meta name="description" content="绿帽子论坛是一个面向成年人的情感倾诉与交流社区，提供婚恋信任、关系边界、心理支持等话题讨论与经验分享。">
+<meta name="keywords" content="绿帽子论坛,情感倾诉社区,婚恋信任,关系边界,心理支持">
+<meta name="author" content="绿帽子论坛">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.lvmaozi-forum.example/">
+<meta property="og:title" content="绿帽子论坛_情感倾诉社区_婚恋信任答疑">
+<meta property="og:description" content="绿帽子论坛是一个面向成年人的情感倾诉与交流社区，提供婚恋信任、关系边界、心理支持等话题讨论与经验分享。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0f6b5c;
+  --brand-dark:#0a4c41;
+  --brand-light:#e6f4f1;
+  --accent:#d98a3d;
+  --accent-dark:#b46b24;
+  --ink:#1b2b29;
+  --ink-soft:#4a5f5c;
+  --paper:#f5f8f7;
+  --card:#ffffff;
+  --line:#d7e3e0;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(15,107,92,.10);
+  --maxw:1180px;
+  font-size:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline;outline:2px solid transparent}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:92%;max-width:var(--maxw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.04em;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;
+}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  margin-left:auto;display:none;
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);
+  border-radius:10px;padding:.45rem .8rem;font-size:1rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-light)}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  color:var(--ink-soft);font-size:.95rem;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a.is-active{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(circle at 12% 18%, rgba(217,138,61,.16), transparent 42%),
+    radial-gradient(circle at 88% 8%, rgba(15,107,92,.20), transparent 46%),
+    linear-gradient(180deg,#ffffff 0%, var(--paper) 100%);
+  padding:3.2rem 0 2.6rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--brand-light);color:var(--brand-dark);
+  font-size:.82rem;font-weight:700;letter-spacing:.06em;
+  padding:.32rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.eyebrow::before{content:"";width:.45rem;height:.45rem;border-radius:50%;background:var(--accent)}
+h1{font-size:clamp(1.85rem,3.6vw,2.9rem);line-height:1.28;margin:.2rem 0 1rem;color:var(--brand-dark)}
+h1 em{font-style:normal;color:var(--accent-dark)}
+.hero p.lead{font-size:1.05rem;color:var(--ink-soft);max-width:46rem;margin:0 0 1.6rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:12px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(15,107,92,.28)}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none;box-shadow:0 10px 26px rgba(15,107,92,.34)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-light);text-decoration:none}
+.hero-stats{display:flex;gap:1.8rem;margin-top:1.9rem;flex-wrap:wrap}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.84rem;color:var(--ink-soft)}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:18px;
+  padding:1.1rem;box-shadow:var(--shadow);
+}
+.hero-card figure{margin:0}
+.hero-card img{border-radius:12px;aspect-ratio:16/11;object-fit:cover}
+.hero-card figcaption{font-size:.82rem;color:var(--ink-soft);margin-top:.6rem}
+
+/* Section base */
+section{padding:3.4rem 0}
+.section-head{margin-bottom:2rem;max-width:52rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2.05rem);color:var(--brand-dark);margin:0 0 .6rem}
+.section-head p{color:var(--ink-soft);margin:0}
+.kicker{
+  font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--accent-dark);margin-bottom:.4rem;
+}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Topic cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfdad4}
+.card h3{margin:.2rem 0 .6rem;font-size:1.12rem;color:var(--brand-dark)}
+.card p{margin:0;color:var(--ink-soft);font-size:.95rem}
+.tag{
+  display:inline-block;font-size:.76rem;font-weight:700;color:var(--brand-dark);
+  background:var(--brand-light);padding:.2rem .6rem;border-radius:999px;margin-bottom:.5rem;
+}
+
+/* Posts filter */
+.filter-bar{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.45rem .8rem;flex:1 1 260px;max-width:420px;
+}
+.search-box input{border:0;outline:0;font-size:.95rem;flex:1;padding:.25rem 0;background:transparent;color:var(--ink)}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.38rem .95rem;font-size:.88rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{background:var(--brand-light);color:var(--brand-dark)}
+.chip.is-active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.post-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.15rem}
+.post{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.35rem;display:flex;flex-direction:column;gap:.65rem;
+  transition:box-shadow .22s,transform .22s;
+}
+.post:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.post h3{margin:0;font-size:1.06rem;color:var(--brand-dark)}
+.post .meta{display:flex;gap:.75rem;flex-wrap:wrap;font-size:.82rem;color:var(--ink-soft)}
+.post p{margin:0;font-size:.94rem;color:var(--ink-soft)}
+.post-actions{display:flex;gap:.55rem;flex-wrap:wrap;margin-top:auto;padding-top:.3rem}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.32rem .8rem;font-size:.84rem;
+  color:var(--ink-soft);cursor:pointer;transition:all .18s;
+}
+.mini-btn:hover{background:var(--brand-light);color:var(--brand-dark);border-color:#bfdad4}
+.mini-btn.liked{background:#fdeee1;border-color:#e9c39a;color:var(--accent-dark);font-weight:700}
+.mini-btn.saved{background:var(--brand-light);border-color:#a8d2c9;color:var(--brand-dark);font-weight:700}
+.empty{grid-column:1/-1;text-align:center;padding:2.2rem 1rem;color:var(--ink-soft);border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1.05rem 1.25rem;font-size:1rem;font-weight:700;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .plus{font-size:1.2rem;color:var(--accent-dark);transition:transform .2s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.25rem}
+.faq-item.open .faq-a{max-height:520px;padding-bottom:1.1rem}
+.faq-a p{margin:0;font-size:.94rem;color:var(--ink-soft)}
+
+/* Split content */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.split img{border-radius:16px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.split h2{margin-top:0}
+.split p{color:var(--ink-soft)}
+.check-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.check-list li{position:relative;padding-left:1.85rem;color:var(--ink-soft);font-size:.96rem}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;
+  width:1.25rem;height:1.25rem;border-radius:50%;background:var(--brand-light);
+  color:var(--brand-dark);font-size:.78rem;display:grid;place-items:center;font-weight:800;
+}
+
+/* Timeline / news */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.news{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .22s,box-shadow .22s}
+.news:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.news img{aspect-ratio:16/10;object-fit:cover}
+.news-body{padding:1.1rem 1.2rem 1.3rem}
+.news time{font-size:.8rem;color:var(--accent-dark);font-weight:700}
+.news h3{font-size:1.02rem;margin:.35rem 0 .5rem;color:var(--brand-dark)}
+.news p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* Quotes */
+.quote-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.quote{
+  background:linear-gradient(160deg,#ffffff,var(--brand-light));
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.5rem;
+}
+.quote p{margin:0 0 .8rem;color:var(--ink);font-size:.98rem}
+.quote footer{font-size:.84rem;color:var(--ink-soft)}
+
+/* Community board */
+.board{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.board-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;text-align:center;transition:transform .22s,box-shadow .22s;
+}
+.board-item:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.board-item b{display:block;font-size:1.45rem;color:var(--brand-dark)}
+.board-item span{font-size:.86rem;color:var(--ink-soft)}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:20px;padding:2.6rem 2rem;text-align:center;
+}
+.cta h2{color:#fff;margin:0 0 .7rem;font-size:clamp(1.35rem,2.4vw,1.9rem)}
+.cta p{color:rgba(255,255,255,.86);max-width:44rem;margin:0 auto 1.6rem}
+.cta .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4)}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.22)}
+
+/* Footer */
+.site-footer{background:#0c3a33;color:#cfe4df;padding:2.8rem 0 1.6rem;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .9rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.site-footer a{color:#cfe4df}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:rgba(207,228,223,.75);
+}
+
+/* Toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#0c3a33;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:300;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(10,40,35,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:250;
+}
+.modal.show{display:flex}
+.modal-card{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:.6}to{transform:scale(1);opacity:1}}
+.modal-card h3{margin:0 0 .6rem;color:var(--brand-dark)}
+.modal-card p{color:var(--ink-soft);font-size:.94rem;margin:0 0 1rem}
+.modal-card input,.modal-card textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;
+  font-size:.95rem;font-family:inherit;color:var(--ink);margin-bottom:.8rem;background:#fbfdfc;
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end}
+
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;z-index:120;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 10px 24px rgba(15,107,92,.35);
+  opacity:0;visibility:hidden;transition:opacity .25s,transform .25s;
+}
+.back-top.show{opacity:1;visibility:visible}
+.back-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3,.news-grid{grid-template-columns:repeat(2,1fr)}
+  .board{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  :root{font-size:15.5px}
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .main-nav{
+    flex-basis:100%;margin-left:0;max-height:0;overflow:hidden;
+    transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:520px}
+  .main-nav ul{flex-direction:column;gap:.2rem;padding:.4rem 0 .8rem}
+  .main-nav a{padding:.6rem .8rem}
+  section{padding:2.5rem 0}
+  .grid-3,.post-list,.news-grid,.quote-grid{grid-template-columns:1fr}
+  .board{grid-template-columns:repeat(2,1fr)}
+  .hero-stats{gap:1.2rem}
+  .cta{padding:2rem 1.2rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"绿帽子论坛",
+  "url":"https://www.lvmaozi-forum.example/",
+  "description":"绿帽子论坛是一个面向成年人的情感倾诉与交流社区，提供婚恋信任、关系边界、心理支持等话题讨论与经验分享。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.lvmaozi-forum.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"绿帽子论坛",
+    "url":"https://www.lvmaozi-forum.example/"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="绿帽子论坛首页">
+      <span class="logo-mark" aria-hidden="true">绿</span>绿帽子论坛
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="is-active">首页</a></li>
+        <li><a href="#topics">话题分类</a></li>
+        <li><a href="#posts">讨论精选</a></li>
+        <li><a href="#guide">关系指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入社区</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">成年人的情感倾诉社区</span>
+        <h1>绿帽子论坛：把难以启齿的<em>信任困惑</em>，放进一个可以认真聊天的地方</h1>
+        <p class="lead">绿帽子论坛面向愿意正视关系问题的成年人，讨论婚恋信任、边界感、沟通方式与心理修复。这里不贴标签、不做审判，只提供更清晰的经验、更冷静的视角，以及一群同样在寻找答案的人。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#posts">浏览最新讨论</a>
+          <a class="btn btn-ghost" href="#join">申请加入社区</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>128,600+</b><span>累计注册成员</span></div>
+          <div class="stat"><b>36,400+</b><span>有效情感话题</span></div>
+          <div class="stat"><b>14 年</b><span>社区陪伴历程</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1508962914676-134849a727f0?auto=format&fit=crop&w=900&q=70" alt="绿帽子论坛成员在安静的书桌前整理情感笔记，记录信任关系的思考" loading="eager" width="900" height="620">
+          <figcaption>每一次认真记录，都是重新理解关系边界的开始。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Topics -->
+  <section id="topics" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Topics</p>
+        <h2>绿帽子论坛的六个核心讨论方向</h2>
+        <p>社区把复杂的情感议题拆成可讨论、可验证的小问题。每个方向都有长期值守的版主与整理过的经验帖，新成员可以从最贴近自己处境的话题开始阅读。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">信任重建</span>
+          <h3>发现异常之后的第一步</h3>
+          <p>绿帽子论坛反复强调：先稳住情绪再收集事实。这里有关于观察、记录、沟通时机的经验整理，也有过来人分享如何避免在冲动中做出不可逆的决定。</p>
+        </article>
+        <article class="card">
+          <span class="tag">关系边界</span>
+          <h3>伴侣与异性的分寸感</h3>
+          <p>边界不是控制，而是双方共识。话题区讨论频繁聊天、单独聚会、隐瞒行程等常见争议，帮助成员分辨“正常社交”与“关系失序”之间的灰色地带。</p>
+        </article>
+        <article class="card">
+          <span class="tag">心理支持</span>
+          <h3>被背叛后的情绪自救</h3>
+          <p>愤怒、羞耻、自我怀疑往往同时出现。论坛整理了一份从急性情绪到长期修复的节奏表，并提示哪些信号需要寻求专业心理咨询或法律援助。</p>
+        </article>
+        <article class="card">
+          <span class="tag">沟通技巧</span>
+          <h3>如何开启一次不崩盘的对话</h3>
+          <p>同样的疑问，换一种表达可能得到完全不同的回应。社区提供可复制的话术框架，帮助成员把指责式提问转换为共同面对问题的邀请。</p>
+        </article>
+        <article class="card">
+          <span class="tag">修复与重建</span>
+          <h3>决定继续走下去的现实条件</h3>
+          <p>原谅不是一句话，而是一段有观察期的过程。这里讨论透明机制、信任修复的时间成本，以及双方是否真的愿意承担改变的代价。</p>
+        </article>
+        <article class="card">
+          <span class="tag">理性离开</span>
+          <h3>结束关系前的准备清单</h3>
+          <p>当修复无望，体面退出同样需要方法。论坛整理了财务梳理、居住安排、亲友沟通与未成年人照护的最低准备项，减少分离期的二次伤害。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Posts -->
+  <section id="posts">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Discussions</p>
+        <h2>本周精选讨论，来自真实的倾诉与复盘</h2>
+        <p>以下内容均来自绿帽子论坛成员在匿名规则下发布的主题帖摘要。你可以按标签筛选，也可以用关键词搜索；点赞与收藏状态会在当前设备保留。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input id="searchInput" type="search" placeholder="搜索话题，如：边界、沟通、信任、修复" aria-label="搜索讨论话题">
+        </label>
+        <div class="chips" id="chips" role="group" aria-label="标签筛选">
+          <button class="chip is-active" data-tag="all">全部</button>
+          <button class="chip" data-tag="信任">信任</button>
+          <button class="chip" data-tag="边界">边界</button>
+          <button class="chip" data-tag="沟通">沟通</button>
+          <button class="chip" data-tag="修复">修复</button>
+          <button class="chip" data-tag="离开">离开</button>
+        </div>
+      </div>
+
+      <div class="post-list" id="postList">
+        <article class="post" data-tags="信任 沟通">
+          <h3>连续三个月下班后失联，我该问还是该等</h3>
+          <div class="meta"><span>楼主 · 南风</span><span>3 天前</span><span>阅读 8,240</span><span>回复 316</span></div>
+          <p>他是销售岗，晚归并不奇怪。真正让我不安的是，手机从原来的随手放变成一直扣在桌上。帖子里的关键提醒是：先确认自己的观察是否可复核，再决定要不要直接对质。</p>
+          <div class="post-actions">
+            <button class="mini-btn like" data-count="418">👍 点赞 <span class="num">418</span></button>
+            <button class="mini-btn save">🔖 收藏</button>
+          </div>
+        </article>
+
+        <article class="post" data-tags="边界">
+          <h3>“只是朋友”这句话，什么时候开始不成立了</h3>
+          <div class="meta"><span>楼主 · 白檀</span><span>5 天前</span><span>阅读 11,903</span><span>回复 502</span></div>
+          <p>讨论集中在三个信号：主动隐瞒、情绪向对方倾斜、对话内容不适合被伴侣看到。多数成员认为，判断标准不在“有没有发生什么”，而在“是否愿意让这段关系见光”。</p>
+          <div class="post-actions">
+            <button class="mini-btn like" data-count="655">👍 点赞 <span class="num">655</span></button>
+            <button class="mini-btn save">🔖 收藏</button>
+          </div>
+        </article>
+
+        <article class="post" data-tags="修复 信任">
+          <h3>决定不分开之后，我们约定的四条透明规则</h3>
+          <div class="meta"><span>楼主 · 迟见</span><span>1 周前</span><span>阅读 14,712</span><span>回复 689</span></div>
+          <p>透明不等于查岗。楼主与伴侣约定：行程主动告知、共同使用家庭日历、重大消费同步、每月一次不被手机打扰的深谈。帖子里最打动人的是那句“我愿意被看见，也愿意看见你”。</p>
+          <div class="post-actions">
+            <button class="mini-btn like" data-count="902">👍 点赞 <span class="num">902</span></button>
+            <button class="mini-btn save">🔖 收藏</button>
+          </div>
+        </article>
+
+        <article class="post" data-tags="沟通">
+          <h3>不指责的开场白，我练了整整两天</h3>
+          <div class="meta"><span>楼主 · 小满</span><span>1 周前</span><span>阅读 6,530</span><span>回复 274</span></div>
+          <p>“我最近很不安，想和你一起看看哪里出了问题”比“你到底有没有骗我”更容易打开对话。社区补充：开场白只是门票，真正决定走向的是对话里能否承受对方不完美的回答。</p>
+          <div class="post-actions">
+            <button class="mini-btn like" data-count="371">👍 点赞 <span class="num">371</span></button>
+            <button class="mini-btn save">🔖 收藏</button>
+          </div>
+        </article>
+
+        <article class="post" data-tags="离开 信任">
+          <h3>真相确认后的第七天，我做了一张表</h3>
+          <div class="meta"><span>楼主 · 陈皮</span><span>2 周前</span><span>阅读 9,884</span><span>回复 431</span></div>
+          <p>表格分三栏：事实、推测、情绪。写完才发现，真正压垮我的不是那件事本身，而是我一直在为对方的沉默找理由。成员建议，情绪栏要留给自己，事实栏才交给对方解释。</p>
+          <div class="post-actions">
+            <button class="mini-btn like" data-count="548">👍 点赞 <span class="num">548</span></button>
+            <button class="mini-btn save">🔖 收藏</button>
+          </div>
+        </article>
+
+        <article class="post" data-tags="修复 沟通">
+          <h3>被原谅之后，道歉者该做的三件小事</h3>
+          <div class="meta"><span>楼主 · 木知</span><span>3 周前</span><span>阅读 7,416</span><span>回复 358</span></div>
+          <p>第一，主动交代行程而不是等被问；第二，在对方情绪回弹时不辩解；第三，把“你都原谅我了”这句话从词典里删掉。修复是长期的日常选择，不是一次性签字。</p>
+          <div class="post-actions">
+            <button class="mini-btn like" data-count="489">👍 点赞 <span class="num">489</span></button>
+            <button class="mini-btn save">🔖 收藏</button>
+          </div>
+        </article>
+
+        <article class="post" data-tags="边界 信任">
+          <h3>共同账户与隐私，是否需要重新划线</h3>
+          <div class="meta"><span>楼主 · 沐文</span><span>1 个月前</span><span>阅读 5,932</span><span>回复 241</span></div>
+          <p>有人主张完全透明，有人强调独立空间。较高赞的回复认为：透明应针对可能影响彼此安全感的部分，而不是要求交出全部隐私；关键在于规则由双方共同商定。</p>
+          <div class="post-actions">
+            <button class="mini-btn like" data-count="312">👍 点赞 <span class="num">312</span></button>
+            <button class="mini-btn save">🔖 收藏</button>
+          </div>
+        </article>
+
+        <article class="post" data-tags="离开 沟通">
+          <h3>如何告诉父母，我们决定分开</h3>
+          <div class="meta"><span>楼主 · 柳七</span><span>1 个月前</span><span>阅读 12,305</span><span>回复 577</span></div>
+          <p>建议先统一口径、再选择场合，避免在孩子面前争执。论坛里很多成员提醒：父母的第一反应往往是心疼和自责，不必在第一次谈话里就解释所有细节。</p>
+          <div class="post-actions">
+            <button class="mini-btn like" data-count="731">👍 点赞 <span class="num">731</span></button>
+            <button class="mini-btn save">🔖 收藏</button>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState" hidden>没有找到匹配的讨论。换个关键词，或点击“全部”查看所有话题。</div>
+    </div>
+  </section>
+
+  <!-- Guide split -->
+  <section id="guide" class="alt">
+    <div class="wrap split">
+      <div>
+        <p class="kicker">Community Guide</p>
+        <h2>绿帽子论坛的社区公约：不围观，不猎奇，只谈可验证的经验</h2>
+        <p>在这里，每一位成员都可能正处于情绪最脆弱的时候。我们要求发帖前先问自己三个问题：这是我自己经历的，还是道听途说的？我的话是在提供帮助，还是在替别人下判决？如果这句话被当事人看到，我是否依然坦然？</p>
+        <ul class="check-list">
+          <li>允许匿名倾诉，但禁止泄露任何可识别他人的信息。</li>
+          <li>鼓励描述具体情境与自己的感受，少用绝对化标签。</li>
+          <li>涉及心理危机、自伤风险的内容，社区会在 30 分钟内响应并给出求助渠道。</li>
+          <li>禁止任何形式的引流、编造“成功案例”或以咨询名义收费。</li>
+          <li>版主有权折叠攻击性回复，并在帖尾公开处理理由。</li>
+          <li>未成年人相关议题一律不展开讨论，涉及情况请直接联系专业机构。</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=900&q=70" alt="绿帽子论坛成员围坐交流关系边界的场景，桌面上放着笔记本与热茶" loading="lazy" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Notes</p>
+        <h2>社区观察与近期话题盘点</h2>
+        <p>绿帽子论坛的编辑组每月汇总讨论趋势，把高频困惑整理成可读的观察记录，方便新成员快速了解近期大家在关心什么。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="笔记本与咖啡杯，象征绿帽子论坛成员记录关系观察与情绪日记" loading="lazy" width="800" height="500">
+          <div class="news-body">
+            <time datetime="2026-12-01">2026年12月1日</time>
+            <h3>“沉默型回避”成为本月高频词</h3>
+            <p>越来越多的成员提到，伴侣并非激烈否认，而是用沉默回避对话。讨论的核心从“要不要查”转向“如何让对方愿意开口”，回复里出现了许多可复用的提问句式。</p>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=70" alt="两人在咖啡馆平等交谈，对应绿帽子论坛倡导的冷静沟通方式" loading="lazy" width="800" height="500">
+          <div class="news-body">
+            <time datetime="2026-11-24">2026年11月24日</time>
+            <h3>修复期设定多少天比较现实？</h3>
+            <p>一次社区投票中，近六成成员选择了“90 天观察期以上”。高赞观点认为，修复不是倒计时，而是用一段可衡量的时间检验承诺是否落实到日常行为。</p>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1493836512294-502baa1986e2?auto=format&fit=crop&w=800&q=70" alt="清晨窗边的安静角落，代表被背叛后的情绪整理与自我照护" loading="lazy" width="800" height="500">
+          <div class="news-body">
+            <time datetime="2026-11-16">2026年11月16日</time>
+            <h3>心理支持版块上线“紧急求助”标签</h3>
+            <p>当成员出现持续失眠、无法进食或自伤念头时，可在帖子上标记求助标签，系统会优先推送给值守志愿者，并附上正规心理援助热线与就医建议。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quotes -->
+  <section class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Voices</p>
+        <h2>他们在这里说过的话</h2>
+        <p>这些留言记录了一个人从混乱走向清晰的过程。为保护隐私，署名均为社区昵称。</p>
+      </div>
+      <div class="quote-grid">
+        <blockquote class="quote">
+          <p>“我在绿帽子论坛潜水了两个月才注册。真正让我留下的是，这里没人急着替我决定离还是不离，他们只问我现在能不能睡着、吃下饭。”</p>
+          <footer>—— 成员「南山有雾」</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“以前我以为忍一忍就过去了。看完别人的复盘我才明白，我缺的不是忍耐，是把不安说清楚的能力。”</p>
+          <footer>—— 成员「半旧信纸」</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“发帖那天我手都在抖。收到几十条回复后，我第一次觉得这件事不止我一个人扛着，那种被接住的感觉很难忘。”</p>
+          <footer>—— 成员「青柠汽水」</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“最后我们还是分开了，但我很感谢这里让我体面地走完最后一段。离开也需要方法，这话我记了很久。”</p>
+          <footer>—— 成员「北岸旧桥」</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- Board -->
+  <section id="join">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Community</p>
+        <h2>绿帽子论坛的日常运转</h2>
+        <p>社区由志愿者版主、创作者与普通成员共同维护。我们相信，稳定的秩序来自清晰的规则与持续的投入，而不是靠热度堆出来的流量。</p>
+      </div>
+      <div class="board">
+        <div class="board-item"><b>48 位</b><span>专职值守版主</span></div>
+        <div class="board-item"><b>24 小时</b><span>违规内容响应</span></div>
+        <div class="board-item"><b>100%</b><span>发帖前隐私提醒</span></div>
+        <div class="board-item"><b>0</b><span>付费咨询引流</span></div>
+      </div>
+      <div class="split" style="margin-top:2.6rem">
+        <div>
+          <h2 style="font-size:1.5rem">加入前，请先了解这几件事</h2>
+          <p>绿帽子论坛只面向成年成员开放，注册时需要确认年龄与自愿遵守公约。我们不会自动推送任何与情感相关的广告，也不会把你的发帖数据用于商业推荐。</p>
+          <p>如果你正处于极端情绪或涉及人身安全的情境，请优先联系当地警方、心理咨询机构或医疗机构，而不是只依赖网络讨论。社区可以提供经验与陪伴，但不能替代专业干预。</p>
+          <div class="hero-actions" style="margin-top:1.2rem">
+            <button class="btn btn-primary" id="openJoin">申请加入</button>
+            <button class="btn btn-ghost" id="openReport">举报或反馈</button>
+          </div>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=70" alt="绿帽子论坛成员围坐讨论社区规则与互助方式的场景" loading="lazy" width="900" height="675">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">FAQ</p>
+        <h2>关于绿帽子论坛的常见问题</h2>
+        <p>以下回答基于社区规则与实际运行情况整理，点击问题即可展开。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">绿帽子论坛是什么性质的社区？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>它是由志愿者维护的中文情感交流社区，主要讨论婚恋关系中的信任危机、边界冲突、沟通障碍与情绪修复。社区不提供任何形式的收费咨询或法律代理，也不对任何成员的关系走向作出判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">发帖会被别人认出来吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>默认支持匿名发布，系统会隐藏注册邮箱与个人资料。但请务必自行隐去地名、公司名、可识别的昵称与照片细节。版主在审核时会主动折叠含明显身份信息的内容，并在站内信提醒修改后重发。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">这里的经验能当作判断依据吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不能。社区内容都是个体经验，带有视角与局限，只能作为参考。涉及财产分割、抚养权、人身安全、心理健康等问题，请咨询执业律师、心理师或相关公共服务机构。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么有的讨论会被折叠或删除？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>典型情况包括：泄露他人隐私、煽动对立与辱骂、编造情节博取关注、以咨询名义引流、涉及未成年人不当内容。所有处理都会在执行后通知发布者并说明理由，如有异议可申请复核一次。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">我想成为版主或内容志愿者，怎么做？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>社区要求申请人达到注册 180 天、无违规记录，并完成一轮规则与情绪应答培训。培训内容涵盖边界意识、危机识别与求助渠道转介。通过后将进入三个月的见习期。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <h2>你不需要先想清楚，才能开口</h2>
+        <p>在绿帽子论坛，大多数人都不是带着答案来的。他们只是带着一个问题、一段没说出口的话，或者一份反复确认后仍然不安的心情。这里有人接住你。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <button class="btn btn-ghost" id="copyLink">复制页面链接</button>
+          <button class="btn btn-ghost" id="openShare">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>绿帽子论坛</h3>
+        <p>一个面向成年人的情感倾诉社区，专注婚恋信任、关系边界、沟通技巧与心理修复的真实讨论。</p>
+      </div>
+      <div>
+        <h3>社区导航</h3>
+        <ul>
+          <li><a href="#topics">话题分类</a></li>
+          <li><a href="#posts">讨论精选</a></li>
+          <li><a href="#guide">社区公约</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>资源与支持</h3>
+        <ul>
+          <li><a href="#join">加入社区</a></li>
+          <li><a href="#news">社区观察</a></li>
+          <li><a href="#faq">情绪危机求助</a></li>
+          <li><a href="#faq">隐私保护说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="#" id="footerReport">举报与反馈</a></li>
+          <li><a href="#" id="footerCopy">复制本站链接</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 绿帽子论坛 · 成年人情感交流社区</span>
+      <span>本站内容为成员经验分享，不构成任何专业建议</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinTitle">
+  <div class="modal-card">
+    <h3 id="joinTitle">申请加入绿帽子论坛</h3>
+    <p>请填写一个希望使用的社区昵称和邮箱，我们会在 24 小时内发送验证信息。本表单仅作演示，不会实际提交数据。</p>
+    <input type="text" id="joinName" placeholder="社区昵称" aria-label="社区昵称">
+    <input type="email" id="joinEmail" placeholder="邮箱地址" aria-label="邮箱地址">
+    <div class="modal-actions">
+      <button class="btn btn-ghost" data-close="joinModal">取消</button>
+      <button class="btn btn-primary" id="joinSubmit">提交申请</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-card">
+    <h3 id="reportTitle">举报或反馈</h3>
+    <p>如果你发现泄露隐私、人身攻击或违规引流的内容，请简述情况，版主会尽快处理。本表单仅作演示。</p>
+    <textarea id="reportText" rows="4" placeholder="请描述需要处理的内容与原因" aria-label="举报内容描述"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" data-close="reportModal">取消</button>
+      <button class="btn btn-primary" id="reportSubmit">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+      mainNav.querySelectorAll('a').forEach(function(x){ x.classList.remove('is-active'); });
+      a.classList.add('is-active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Filter + search */
+  var posts = Array.prototype.slice.call(document.querySelectorAll('#postList .post'));
+  var emptyState = document.getElementById('emptyState');
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    posts.forEach(function(p){
+      var tags = (p.getAttribute('data-tags') || '').split(' ');
+      var text = p.textContent.toLowerCase();
+      var tagOk = currentTag === 'all' || tags.indexOf(currentTag) !== -1;
+      var qOk = q === '' || text.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      p.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('is-active'); });
+      c.classList.add('is-active');
+      currentTag = c.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* Like & save */
+  document.querySelectorAll('#postList .like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(btn.getAttribute('data-count'), 10);
+      if(btn.classList.contains('liked')){
+        n = n - 1;
+        btn.classList.remove('liked');
+        btn.innerHTML = '👍 点赞 <span class="num">' + n + '</span>';
+      } else {
+        n = n + 1;
+        btn.classList.add('liked');
+        btn.innerHTML = '👍 已赞 <span class="num">' + n + '</span>';
+      }
+      btn.setAttribute('data-count', n);
+    });
+  });
+  document.querySelectorAll('#postList .save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '🔖 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入你的收藏');
+      }
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('#faqList .faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('#faqList .faq-item').forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* Modals */
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(m){ m.classList.add('show'); }
+  }
+  function closeModal(id){
+    var m = document.getElementById(id);
+    if(m){ m.classList.remove('show'); }
+  }
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', function(){ closeModal(b.getAttribute('data-close')); });
+  });
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m){ m.classList.remove('show'); }
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal.show').forEach(function(m){ m.classList.remove('show'); });
+    }
+  });
+
+  var openJoin = document.getElementById('openJoin');
+  var openReport = document.getElementById('openReport');
+  var footerReport = document.getElementById('footerReport');
+  if(openJoin) openJoin.addEventListener('click', function(){ openModal('joinModal'); });
+  if(openReport) openReport.addEventListener('click', function(){ openModal('reportModal'); });
+  if(footerReport) footerReport.addEventListener('click', function(e){ e.preventDefault(); openModal('reportModal'); });
+
+  var joinSubmit = document.getElementById('joinSubmit');
+  joinSubmit.addEventListener('click', function(){
+    var name = document.getElementById('joinName').value.trim();
+    var mail = document.getElementById('joinEmail').value.trim();
+    if(!name || !mail){
+      showToast('请先填写昵称与邮箱');
+      return;
+    }
+    closeModal('joinModal');
+    showToast('申请已收到，请留意邮箱验证信息');
+  });
+
+  var reportSubmit = document.getElementById('reportSubmit');
+  reportSubmit.addEventListener('click', function(){
+    var txt = document.getElementById('reportText').value.trim();
+    if(txt.length < 5){
+      showToast('请至少填写 5 个字的描述');
+      return;
+    }
+    closeModal('reportModal');
+    document.getElementById('reportText').value = '';
+    showToast('反馈已提交，版主会尽快查看');
+  });
+
+  /* Copy link & share */
+  function copyLink(){
+    var link = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = link;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  }
+  var copyBtn = document.getElementById('copyLink');
+  var footerCopy = document.getElementById('footerCopy');
+  if(copyBtn) copyBtn.addEventListener('click', copyLink);
+  if(footerCopy) footerCopy.addEventListener('click', function(e){ e.preventDefault(); copyLink(); });
+
+  var shareBtn = document.getElementById('openShare');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var title = document.title;
+      var url = window.location.href;
+      if(navigator.share){
+        navigator.share({title:title, url:url}).catch(function(){});
+      } else {
+        showToast('可复制地址栏链接，分享给需要的朋友');
+      }
+    });
+  }
+
+  /* Back to top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
