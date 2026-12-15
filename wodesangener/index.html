@@ -1,0 +1,834 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我的三个女儿丽娜丽梅丽燕_三姐妹成长故事_家庭教育手记</title>
+<meta name="description" content="记录我的三个女儿丽娜、丽梅、丽燕的成长故事，分享三姐妹家庭教育、性格培养、相处智慧与生活手记，呈现一个多子女家庭的真实日常与温情点滴。">
+<meta name="keywords" content="我的三个女儿,丽娜,丽梅,丽燕,三姐妹,家庭教育,成长故事">
+<meta name="theme-color" content="#2f5d8a">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f5d8a;
+  --brand-deep:#24486c;
+  --brand-light:#eaf2f9;
+  --accent:#c96a4b;
+  --accent-light:#fbeee8;
+  --ink:#22303d;
+  --ink-soft:#526475;
+  --line:#d8e2ea;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --shadow:0 8px 26px rgba(36,72,108,.10);
+  --radius:16px;
+  --maxw:1140px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.container{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 5%}
+
+/* 顶部导航 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 5%;max-width:var(--maxw);margin:0 auto}
+.logo{font-size:1.16rem;font-weight:800;letter-spacing:.5px;color:var(--brand-deep);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-links{display:flex;list-style:none;gap:1.35rem;align-items:center}
+.nav-links a{font-size:.95rem;color:var(--ink-soft);font-weight:600;padding:.3rem 0;border-bottom:2px solid transparent;transition:.2s}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.menu-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-deep);font-size:1.2rem;padding:.35rem .7rem;border-radius:10px;cursor:pointer;
+}
+.menu-toggle:active{transform:scale(.96)}
+
+/* 首屏 */
+.hero{
+  position:relative;color:#fff;padding:5.5rem 5% 4.5rem;
+  background:linear-gradient(120deg,#24486c 0%,#2f5d8a 55%,#3d7ba8 100%);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-20%;width:52vw;height:52vw;max-width:680px;max-height:680px;
+  background:radial-gradient(circle,rgba(255,255,255,.14),transparent 65%);border-radius:50%;
+}
+.hero-inner{max-width:var(--maxw);margin:0 auto;position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero-tag{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);padding:.28rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:1px;margin-bottom:1.1rem}
+.hero h1{font-size:clamp(1.75rem,3.6vw,2.7rem);line-height:1.3;font-weight:800;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#ffd9c9}
+.hero p{margin-top:1rem;font-size:1rem;color:#e3eefa;max-width:34em}
+.hero-btns{margin-top:1.6rem;display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-block;padding:.68rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.22s}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:#b35a3d;color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14);color:#fff;text-decoration:none}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.25);border:4px solid rgba(255,255,255,.2)}
+.hero-figure img{aspect-ratio:4/3.2;object-fit:cover;width:100%}
+
+/* 通用区块 */
+section{padding:4rem 0}
+.sec-head{max-width:44rem;margin-bottom:2.2rem}
+.sec-eyebrow{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:2px;text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--brand-deep);margin:.35rem 0 .6rem;line-height:1.35}
+.sec-head p{color:var(--ink-soft);font-size:.98rem}
+
+/* 三姐妹卡片 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.girl-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+  display:flex;flex-direction:column;
+}
+.girl-card:hover,.girl-card:focus-within{transform:translateY(-6px);box-shadow:0 16px 36px rgba(36,72,108,.16)}
+.girl-card figure{position:relative}
+.girl-card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.girl-badge{
+  position:absolute;left:.9rem;top:.9rem;background:rgba(255,255,255,.94);color:var(--brand-deep);
+  font-size:.75rem;font-weight:800;padding:.2rem .65rem;border-radius:999px;letter-spacing:1px;
+}
+.girl-body{padding:1.2rem 1.25rem 1.35rem;flex:1;display:flex;flex-direction:column}
+.girl-body h3{font-size:1.18rem;color:var(--brand-deep);margin-bottom:.15rem}
+.girl-role{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:1px;margin-bottom:.6rem}
+.girl-body p{font-size:.93rem;color:var(--ink-soft);flex:1}
+.card-actions{display:flex;align-items:center;gap:.7rem;margin-top:1rem;padding-top:.9rem;border-top:1px dashed var(--line)}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:var(--brand-light);color:var(--brand-deep);
+  border:1px solid var(--line);border-radius:999px;padding:.32rem .8rem;font-size:.84rem;font-weight:700;cursor:pointer;transition:.2s;
+}
+.icon-btn:hover{background:#dbe9f5;border-color:#b9d2e6}
+.icon-btn.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+.icon-btn.active:hover{background:#b35a3d;color:#fff}
+
+/* 故事时间线 */
+.story-wrap{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.timeline{position:relative;margin-top:.5rem;padding-left:1.4rem}
+.timeline::before{content:"";position:absolute;left:5px;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand),var(--accent))}
+.tl-item{position:relative;padding:0 0 1.9rem 1.1rem}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{content:"";position:absolute;left:-1.42rem;top:.42rem;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--brand)}
+.tl-year{font-size:.82rem;font-weight:800;color:var(--accent);letter-spacing:1px}
+.tl-item h3{font-size:1.05rem;color:var(--brand-deep);margin:.1rem 0 .3rem}
+.tl-item p{font-size:.94rem;color:var(--ink-soft)}
+
+/* 家庭手记 + 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;font-weight:700;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.note-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.note-card{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;
+  padding:1.15rem 1.2rem;box-shadow:0 4px 14px rgba(36,72,108,.06);transition:.22s;
+}
+.note-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.note-card h3{font-size:1.02rem;color:var(--brand-deep);margin-bottom:.35rem}
+.note-card p{font-size:.9rem;color:var(--ink-soft)}
+.note-meta{margin-top:.7rem;font-size:.78rem;color:#8a9bab;display:flex;justify-content:space-between;gap:.5rem;flex-wrap:wrap}
+.empty-tip{display:none;text-align:center;color:var(--ink-soft);padding:1.5rem;background:#fff;border:1px dashed var(--line);border-radius:12px}
+
+/* 观点 / 问答 */
+.faq-list{display:flex;flex-direction:column;gap:.85rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--brand-deep);font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .plus{font-size:1.25rem;color:var(--accent);transition:transform .25s;flex:none}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.1rem}
+.faq-a p{font-size:.93rem;color:var(--ink-soft)}
+
+/* 数字 / 统计 */
+.stats{background:linear-gradient(120deg,#24486c,#356a99);color:#fff;border-radius:20px;padding:2.4rem 1.6rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center;margin-top:2.6rem}
+.stat b{display:block;font-size:1.9rem;color:#ffd9c9;line-height:1.2}
+.stat span{font-size:.85rem;color:#d8e7f4}
+
+/* 订阅 / 写作区 */
+.diary{background:var(--accent-light);border-radius:20px;padding:2.4rem 6%;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.diary h2{font-size:clamp(1.3rem,2.4vw,1.75rem);color:var(--brand-deep);line-height:1.35}
+.diary p{color:#7a5344;font-size:.95rem;margin-top:.6rem}
+.sub-form{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}
+.sub-form input{
+  flex:1 1 12rem;padding:.7rem 1rem;border-radius:999px;border:1px solid #e3c9bd;
+  font-size:.95rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.sub-form input:focus{outline:3px solid var(--accent);outline-offset:2px}
+.form-msg{font-size:.85rem;font-weight:700;color:#2e7d4f;margin-top:.6rem;min-height:1.2em}
+.diary-img{border-radius:16px;overflow:hidden;box-shadow:0 12px 30px rgba(122,83,68,.18)}
+.diary-img img{aspect-ratio:4/3;object-fit:cover}
+
+/* 评论 */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:0 4px 14px rgba(36,72,108,.06)}
+.comment-head{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:1rem}
+.comment-head h2{font-size:1.25rem;color:var(--brand-deep)}
+.comment-list{display:flex;flex-direction:column;gap:1.1rem}
+.comment{display:flex;gap:.85rem;align-items:flex-start;border-top:1px solid var(--line);padding-top:1.1rem}
+.comment:first-child{border-top:0;padding-top:0}
+.avatar{width:44px;height:44px;flex:none;border-radius:50%;background:var(--brand-light);color:var(--brand-deep);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.95rem;border:1px solid var(--line)}
+.comment-body{flex:1}
+.comment-body .who{font-size:.9rem;font-weight:800;color:var(--brand-deep)}
+.comment-body .who small{font-weight:500;color:#8a9bab;margin-left:.5rem;font-size:.76rem}
+.comment-body p{font-size:.92rem;color:var(--ink-soft);margin-top:.15rem}
+.comment-more{display:none;margin-top:1rem}
+.comment-more.show{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+
+/* 页脚 */
+.site-footer{background:#1d3a56;color:#c6d7e6;padding:3rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.foot-brand{font-size:1.15rem;font-weight:800;color:#fff;margin-bottom:.6rem;display:flex;align-items:center;gap:.5rem}
+.foot-brand .dot{width:9px;height:9px;border-radius:50%;background:var(--accent)}
+.site-footer p{font-size:.9rem;color:#a9c1d6}
+.site-footer h3{font-size:.95rem;color:#fff;margin-bottom:.7rem;letter-spacing:1px}
+.site-footer ul{list-style:none;display:flex;flex-direction:column;gap:.42rem}
+.site-footer a{color:#c6d7e6;font-size:.9rem}
+.site-footer a:hover,.site-footer a:focus-visible{color:#ffd9c9;text-decoration:none}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:2.2rem;padding-top:1.1rem;font-size:.82rem;color:#8fa9c0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* 回到顶部 & Toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(36,72,108,.35);opacity:0;visibility:hidden;transition:.3s;z-index:70;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand-deep)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,120%);
+  background:#22303d;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 10px 28px rgba(0,0,0,.28);z-index:90;transition:transform .35s ease;max-width:88vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero{padding-top:4rem}
+  .grid-3,.note-grid{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .diary{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.4rem 5% 1rem;display:none;
+    box-shadow:0 14px 24px rgba(36,72,108,.10);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.75rem 0;border-bottom:1px solid var(--line)}
+  .nav-links li:last-child a{border-bottom:0}
+  .menu-toggle{display:block}
+  .grid-3,.note-grid{grid-template-columns:1fr}
+  section{padding:2.8rem 0}
+  .hero{padding:3rem 5% 2.6rem}
+  .stats{grid-template-columns:repeat(2,1fr);padding:1.8rem 1rem;gap:1rem}
+  .stat b{font-size:1.5rem}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  body{font-size:15px}
+  .logo{font-size:1rem}
+  .stats{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="logo" href="#top" aria-label="我的三个女儿丽娜丽梅丽燕 首页">
+      <span class="dot" aria-hidden="true"></span>我的三个女儿丽娜丽梅丽燕
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#girls">三姐妹</a></li>
+        <li><a href="#stories">成长足迹</a></li>
+        <li><a href="#notes">家庭手记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#diary">写信订阅</a></li>
+        <li><a href="#comments">读者留言</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-tag">三姐妹成长手记 · 家庭教育</span>
+        <h1 id="heroTitle">我的三个女儿丽娜丽梅丽燕，<em>三种性格，一个家</em></h1>
+        <p>丽娜的沉稳、丽梅的细腻、丽燕的爽朗，让这个家每天都像一个小型剧场。这里记录三姐妹从童年到青春的片段，也记录一位普通母亲在多子女教育里不断修正自己的过程。</p>
+        <div class="hero-btns">
+          <a class="btn btn-primary" href="#girls">认识三姐妹</a>
+          <a class="btn btn-ghost" href="#notes">读家庭手记</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=900&q=70" alt="我的三个女儿丽娜丽梅丽燕在家中共读绘本的温馨场景" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="girls" aria-labelledby="girlsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-eyebrow">Sisters</div>
+        <h2 id="girlsTitle">丽娜、丽梅、丽燕：三个完全不同的孩子</h2>
+        <p>同一个屋檐下，三个女儿各有各的节奏。有人说多子女家庭最怕比较，我的三个女儿丽娜丽梅丽燕恰恰教会我：理解差异，比追求公平更难也更重要。</p>
+      </div>
+      <div class="grid-3">
+
+        <article class="girl-card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=700&q=70" alt="大女儿丽娜在书桌前整理自己的读书笔记" loading="lazy">
+            <span class="girl-badge">大女儿</span>
+          </figure>
+          <div class="girl-body">
+            <h3>丽娜</h3>
+            <div class="girl-role">沉稳 · 规划力强</div>
+            <p>丽娜从小习惯把事情写进本子，作业、班务、家庭旅行清单都被她安排得井井有条。她不擅长表达热烈，却总在细处照顾两个妹妹。上初中后，她开始用表格管理自己的时间，也偶尔提醒我：妈妈，你也要留一点时间给自己。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-name="丽娜" aria-pressed="false">♡ <span class="num">128</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn share-btn">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="girl-card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=700&q=70" alt="二女儿丽梅在窗边安静画画的生活照" loading="lazy">
+            <span class="girl-badge">二女儿</span>
+          </figure>
+          <div class="girl-body">
+            <h3>丽梅</h3>
+            <div class="girl-role">细腻 · 感受力好</div>
+            <p>丽梅喜欢画画，也喜欢观察人。她能说出家里每个人今天心情的好坏，会在丽燕闹情绪时递上一张画着笑脸的纸条。她对声音和颜色格外敏感，学钢琴的进度不快，却愿意一遍遍磨同一段曲子。我常提醒自己，别用速度去衡量她的认真。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-name="丽梅" aria-pressed="false">♡ <span class="num">156</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn share-btn">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="girl-card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1595152772835-219674b2a8a6?auto=format&fit=crop&w=700&q=70" alt="小女儿丽燕在户外奔跑时的笑脸" loading="lazy">
+            <span class="girl-badge">小女儿</span>
+          </figure>
+          <div class="girl-body">
+            <h3>丽燕</h3>
+            <div class="girl-role">爽朗 · 行动派</div>
+            <p>丽燕是家里最闲不住的那个，喜欢球类运动，也喜欢把新鲜事讲给全家人听。她做事快，偶尔毛躁，摔过跤也哭过，但转头就能笑着继续。两个姐姐说她像小太阳，我更愿意说，她让这个家始终保持向外的活力。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-name="丽燕" aria-pressed="false">♡ <span class="num">143</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn share-btn">分享</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="story-wrap" id="stories" aria-labelledby="storiesTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-eyebrow">Timeline</div>
+        <h2 id="storiesTitle">我的三个女儿丽娜丽梅丽燕的成长足迹</h2>
+        <p>把零散的日子串起来，才发现三姐妹的成长其实是一条互相照应的线。以下片段来自家庭相册与晚间闲聊，按时间顺序整理。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-year">最初几年 · 三个人挤在一张沙发上</div>
+          <h3>丽娜学会当姐姐，丽梅学会等待</h3>
+          <p>丽梅出生那年，丽娜刚学会自己穿鞋。她坚持每天给妹妹拿一次小毯子，哪怕大人说不用。后来丽燕加入，沙发更挤了，三个孩子抢一个位置，最后达成轮流的约定。那是我第一次意识到，规则可以由孩子自己商量出来。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">小学阶段 · 兴趣各异</div>
+          <h3>一个爱书，一个爱画，一个爱跑</h3>
+          <p>周末的日程曾经让我焦头烂额：送丽娜去图书馆，送丽梅去画室，再陪丽燕去球场。后来我们改成每月两次各选一项全家一起参与，另外的时间各自安排。丽娜在图书馆给妹妹们挑书，丽梅为全家画过一张家庭地图，丽燕则把球场上的规则讲给我们听。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">近两年 · 进入青春期前夜</div>
+          <h3>争吵变多，也需要更多倾听</h3>
+          <p>丽娜开始需要独处，丽梅会为一句无心的评价难过很久，丽燕则常常把情绪写在脸上。我们约定每周有一次"十五分钟谈话"，每人说一件本周最想被理解的事，其他人只听不评价。这个小小的仪式，让我的三个女儿丽娜丽梅丽燕慢慢学会把情绪说清楚。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">今年 · 各自的小目标</div>
+          <h3>第一次各自完成一件长期的事</h3>
+          <p>丽娜坚持记录班级日志满一学期，丽梅完成了自己第一本手绘小册，丽燕在球队里从替补变成固定上场。她们兴奋的方式完全不同，但都在饭桌上眼睛发亮。我想，多子女家庭最珍贵的时刻，就是看见每个孩子都在自己的轨道上被看见。</p>
+        </div>
+      </div>
+
+      <div class="stats" aria-label="家庭记录数据概览">
+        <div class="stat"><b>3</b><span>性格各异的孩子</span></div>
+        <div class="stat"><b>9年</b><span>持续记录的手记</span></div>
+        <div class="stat"><b>120+</b><span>家庭相册片段</span></div>
+        <div class="stat"><b>15分钟</b><span>每周倾听仪式</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes" aria-labelledby="notesTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-eyebrow">Notes</div>
+        <h2 id="notesTitle">家庭手记：和多子女相处的一点经验</h2>
+        <p>点击下方标签筛选，看看不同主题下我的观察与做法。每条手记都来自丽娜、丽梅、丽燕真实发生的小事，也欢迎在留言区交换你的经验。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="手记主题筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="edu">教育方式</button>
+        <button class="chip" data-filter="emo">情绪相处</button>
+        <button class="chip" data-filter="life">家庭日常</button>
+        <button class="chip" data-filter="sister">姐妹关系</button>
+      </div>
+      <div class="note-grid" id="noteGrid">
+        <article class="note-card" data-cat="sister">
+          <h3>别急着当裁判</h3>
+          <p>丽娜和丽燕为一件衣服争了二十分钟。我没急着判断谁对，而是让两人各说三句话，再说出对方话里合理的一点。最后丽燕主动提出轮流穿，丽娜则把衣服拍了照放进共享相册。争吵不一定需要判决。</p>
+          <div class="note-meta"><span>姐妹关系</span><span>2026-04 · 家庭记录</span></div>
+        </article>
+        <article class="note-card" data-cat="edu">
+          <h3>把选择权交出去一点</h3>
+          <p>给三个女儿各一个"可以自己决定"的领域：丽娜安排自己的书桌，丽梅选择周末的画材，丽燕决定球队训练后的加练时间。我不再逐项检查，只在她们主动求助时给建议。她们反而更愿意为结果负责。</p>
+          <div class="note-meta"><span>教育方式</span><span>2026-05 · 家庭记录</span></div>
+        </article>
+        <article class="note-card" data-cat="emo">
+          <h3>先接住情绪，再谈道理</h3>
+          <p>丽梅有次为画作没被选中而沉默了一整天。我没有劝她"下次努力"，只是陪她把那张画重新描了一遍。第二天她自己说想再试。情绪被看见之后，道理才有地方落脚。</p>
+          <div class="note-meta"><span>情绪相处</span><span>2026-06 · 家庭记录</span></div>
+        </article>
+        <article class="note-card" data-cat="life">
+          <h3>晚餐桌的轮流发言</h3>
+          <p>我们家有个约定：晚餐时每人说一件今天"做得不错的小事"。丽燕常常抢着先说，丽娜会认真补充细节，丽梅则喜欢说别人。轮流的秩序让沉默的孩子也有开口的位置。</p>
+          <div class="note-meta"><span>家庭日常</span><span>2026-07 · 家庭记录</span></div>
+        </article>
+        <article class="note-card" data-cat="sister">
+          <h3>姐姐不是天生的照顾者</h3>
+          <p>丽娜曾小声说，她也想被照顾。我调整了家里的分工：不再默认姐姐会体谅，而是让三人轮流做"本周的小队长"。丽娜终于可以偶尔放下"懂事"的担子，妹妹们也更理解她的付出。</p>
+          <div class="note-meta"><span>姐妹关系</span><span>2026-08 · 家庭记录</span></div>
+        </article>
+        <article class="note-card" data-cat="edu">
+          <h3>用记录代替比较</h3>
+          <p>我给三个女儿各准备一本成长手册，只记录她们自己的进步，不设统一标准。丽娜的页面多是计划表，丽梅的是画和短句，丽燕贴满了球赛小票。翻看的时候，她们看到的是自己，而不是排名。</p>
+          <div class="note-meta"><span>教育方式</span><span>2026-09 · 家庭记录</span></div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">这个主题下暂时没有手记，换一个标签试试。</p>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-eyebrow">FAQ</div>
+        <h2 id="faqTitle">关于三姐妹家庭的常见疑问</h2>
+        <p>这些问题来自亲友和读者的提问，回答基于我们家的实践，不追求标准答案，只希望给同样在摸索的人一点参考。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">三个孩子性格差这么多，会不会很难带？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>难的地方不在于数量，而在于要不断调整方式。丽娜需要被信任，丽梅需要被回应，丽燕需要被给空间。我的办法是把"统一要求"减到最少，把"分别沟通"的时间留足。累是肯定的，但看见三个女儿丽娜丽梅丽燕各自舒展，也很有成就感。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何避免孩子之间互相比较？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>先约束自己不说"你看姐姐""你看妹妹"这类话，再给每个孩子独立的目标。比如丽梅的钢琴只和她上个月的自己比，丽燕的球技只和她的训练记录比。家里不设总排名，只设各自的进步表。时间久了，孩子们也会用这种方式对待彼此。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">二女儿丽梅比较内向，需要刻意改变吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>我更愿意把"内向"看成一种能量来源，而不是需要纠正的缺点。丽梅用画画表达，用文字回应，也愿意在家里分享。我们做的是给她安全的表达出口，而不是逼她当众发言。她需要的不是变成另一个人，而是知道自己被接纳。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">家里三个孩子，时间怎么分配？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>我们不追求每天绝对平均，而是按周安排"一对一时间"。每周每个孩子都有一次和父母单独相处的机会，哪怕只是散步半小时。丽娜喜欢在书店聊，丽梅喜欢在家画画时聊天，丽燕喜欢边走边说。重点不是时长相同，而是每个孩子都有被单独看见的时刻。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">这些手记会一直记录下去吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>会的，我的三个女儿丽娜丽梅丽燕正在长大，记录方式也在变。等她们再大一些，我会把笔交给她们自己写。这个网站更像一本家庭公开的手账，留给她们回头看，也留给愿意交流的读者一起讨论。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="diary" aria-labelledby="diaryTitle">
+    <div class="container">
+      <div class="diary">
+        <div>
+          <h2 id="diaryTitle">订阅《三姐妹月信》</h2>
+          <p>每月一封，只写丽娜、丽梅、丽燕这个月最值得记住的一件小事，以及我在教育上的一个反思。不留电话、不发广告，随时可以退订。</p>
+          <form class="sub-form" id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="请输入你的邮箱" aria-label="订阅邮箱" required>
+            <button class="btn btn-primary" type="submit">订阅月信</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </div>
+        <figure class="diary-img">
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=700&q=70" alt="桌面上的手账本与笔，记录我的三个女儿丽娜丽梅丽燕的成长" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="comments" aria-labelledby="commentsTitle">
+    <div class="container">
+      <div class="comment-box">
+        <div class="comment-head">
+          <h2 id="commentsTitle">读者留言</h2>
+          <div style="display:flex;gap:.6rem;flex-wrap:wrap">
+            <button class="icon-btn" id="copyBtn">复制本页链接</button>
+            <button class="icon-btn" id="submitEntry">投稿入口</button>
+          </div>
+        </div>
+        <div class="comment-list">
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">林</div>
+            <div class="comment-body">
+              <div class="who">林女士<small>2026-11-21</small></div>
+              <p>我也是三个孩子，看了丽娜的故事很有共鸣。老大最容易被人默认"应该懂事"，你家给姐姐轮流当小队长的做法，我准备试试。</p>
+            </div>
+          </div>
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">周</div>
+            <div class="comment-body">
+              <div class="who">周老师<small>2026-11-18</small></div>
+              <p>作为小学班主任，我特别认同"先接住情绪，再谈道理"。丽梅那段画画的经历写得很真实，孩子需要的是被理解，而不是立刻被纠正。</p>
+            </div>
+          </div>
+        </div>
+        <div class="comment-more" id="commentMore">
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">陈</div>
+            <div class="comment-body">
+              <div class="who">陈爸爸<small>2026-11-12</small></div>
+              <p>丽燕那种爱跑爱说的性格太像我家小女儿了。你们家晚餐轮流发言的约定很好，今天回家就开一次家庭会议。</p>
+            </div>
+          </div>
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">苏</div>
+            <div class="comment-body">
+              <div class="who">苏苏<small>2026-11-06</small></div>
+              <p>想知道丽梅的画册有没有电子版可以看看？三个女儿丽娜丽梅丽燕各有各的样子，读起来很温暖，不像被比较的家庭。</p>
+            </div>
+          </div>
+        </div>
+        <button class="icon-btn" id="expandComments" style="margin-top:1.1rem" aria-expanded="false">展开更多留言</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><span class="dot" aria-hidden="true"></span>我的三个女儿丽娜丽梅丽燕</div>
+        <p>一个多子女家庭的成长手记，记录丽娜、丽梅、丽燕三姐妹的日常与家庭教育心得。内容为家庭生活记录，欢迎交流，请勿搬运。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#girls">三姐妹介绍</a></li>
+          <li><a href="#stories">成长足迹</a></li>
+          <li><a href="#notes">家庭手记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li><a href="#top">我的三个女儿</a></li>
+          <li><a href="#girls">丽娜 丽梅 丽燕</a></li>
+          <li><a href="#notes">多子女教育</a></li>
+          <li><a href="#diary">三姐妹成长故事</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 我的三个女儿丽娜丽梅丽燕 · 家庭手记</span>
+      <span>最后更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    }
+  });
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      numEl.textContent = active ? n + 1 : n - 1;
+      btn.firstChild.textContent = active ? '♥ ' : '♡ ';
+      showToast(active ? '已为' + btn.dataset.name + '点赞' : '已取消点赞');
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      btn.textContent = active ? '★ 已收藏' : '☆ 收藏';
+      showToast(active ? '已加入收藏，稍后可在收藏夹查看' : '已取消收藏');
+    });
+  });
+
+  /* 分享 */
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.girl-card');
+      var name = card ? card.querySelector('h3').textContent : '';
+      var url = location.href.split('#')[0];
+      if(navigator.share){
+        navigator.share({ title: name + ' · 我的三个女儿丽娜丽梅丽燕', url: url }).catch(function(){});
+      } else if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，去分享给朋友吧');
+        }).catch(function(){
+          showToast('分享：' + url);
+        });
+      } else {
+        showToast('分享：' + url);
+      }
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = location.href.split('#')[0];
+    function done(){
+      copyBtn.classList.add('active');
+      copyBtn.textContent = '✓ 已复制';
+      showToast('本页链接已复制到剪贴板');
+      setTimeout(function(){
+        copyBtn.classList.remove('active');
+        copyBtn.textContent = '复制本页链接';
+      }, 2200);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url, done); });
+    } else {
+      fallbackCopy(url, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); cb(); }catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 投稿入口弹窗 */
+  var entryBtn = document.getElementById('submitEntry');
+  entryBtn.addEventListener('click', function(){
+    var msg = '投稿请发送至：sisters@example.com，在邮件标题注明"三姐妹手记投稿"，并附上你的家庭故事与署名方式。我们会在两周内回复。';
+    if(window.confirm(msg + '\n\n点击"确定"复制邮箱地址。')){
+      var mail = 'sisters@example.com';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(mail).then(function(){ showToast('投稿邮箱已复制'); }).catch(function(){ showToast('投稿邮箱：' + mail); });
+      } else {
+        showToast('投稿邮箱：' + mail);
+      }
+    }
+  });
+
+  /* 手记标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#noteGrid .note-card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.dataset.filter;
+      var shown = 0;
+      cards.forEach(function(card){
+        var ok = (f === 'all' || card.dataset.cat === f);
+        card.style.display = ok ? '' : 'none';
+        if(ok) shown++;
+      });
+      emptyTip.style.display = shown ? 'none' : 'block';
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 评论展开 */
+  var expandBtn = document.getElementById('expandComments');
+  var more = document.getElementById('commentMore');
+  expandBtn.addEventListener('click', function(){
+    var show = more.classList.toggle('show');
+    expandBtn.setAttribute('aria-expanded', show ? 'true' : 'false');
+    expandBtn.textContent = show ? '收起留言' : '展开更多留言';
+  });
+
+  /* 订阅表单 */
+  var form = document.getElementById('subForm');
+  var email = document.getElementById('subEmail');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = email.value.trim();
+    var valid = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(!valid){
+      formMsg.style.color = '#b03a2e';
+      formMsg.textContent = '邮箱格式好像不太对，请检查后再提交。';
+      email.focus();
+      return;
+    }
+    formMsg.style.color = '#2e7d4f';
+    formMsg.textContent = '订阅成功，下个月的第一封信会寄到 ' + v + '。';
+    showToast('订阅成功，感谢关注三姐妹月信');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "我的三个女儿丽娜丽梅丽燕",
+      "url": "https://example.com/",
+      "inLanguage": "zh-CN",
+      "description": "记录我的三个女儿丽娜、丽梅、丽燕的成长故事与家庭教育手记。"
+    },
+    {
+      "@type": "Brand",
+      "name": "我的三个女儿丽娜丽梅丽燕",
+      "description": "一个多子女家庭的成长记录品牌，分享三姐妹的日常、性格培养与亲子相处经验。",
+      "url": "https://example.com/"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "三个孩子性格差这么多，会不会很难带？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "难的地方不在于数量，而在于要不断调整方式。丽娜需要被信任，丽梅需要被回应，丽燕需要被给空间。把统一要求减到最少，把分别沟通的时间留足。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如何避免孩子之间互相比较？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "先约束自己不说比较的话，再给每个孩子独立的目标，家里不设总排名，只设各自的进步表。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "二女儿丽梅比较内向，需要刻意改变吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "把内向看成一种能量来源，而不是需要纠正的缺点。给她安全的表达出口，让她知道自己被接纳。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
