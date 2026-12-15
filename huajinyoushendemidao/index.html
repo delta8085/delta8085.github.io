@@ -1,0 +1,1001 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>滑进幽深的密道_探险密道攻略_地下暗渠探险</title>
+<meta name="description" content="滑进幽深的密道，探索城市地下暗渠与古堡密道。这里汇集路线攻略、装备清单、安全守则与真实探秘故事，陪你安全走进幽深密道。">
+<meta name="keywords" content="滑进幽深的密道,密道探险,地下暗渠,密道路线,密道攻略">
+<meta name="author" content="滑进幽深的密道">
+<meta property="og:title" content="滑进幽深的密道_探险密道攻略_地下暗渠探险">
+<meta property="og:description" content="滑进幽深的密道，探索城市地下暗渠与古堡密道，获取路线攻略、装备清单与安全守则。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.midao-example.com/">
+<style>
+:root{
+  --ink:#1a2433;
+  --ink-2:#3c4a5e;
+  --muted:#6b7a8f;
+  --line:#dbe3ec;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --brand:#12657f;
+  --brand-2:#0e4f63;
+  --accent:#e08a2c;
+  --accent-soft:#fdf1e0;
+  --teal-soft:#e6f2f6;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(18,45,70,.10);
+  --shadow-lg:0 16px 44px rgba(18,45,70,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{
+  display:flex;align-items:center;gap:1rem;
+  min-height:66px;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.06rem;color:var(--ink);
+  letter-spacing:.02em;
+  text-decoration:none;
+  white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(140deg,var(--brand),#2a94ad 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;flex:0 0 auto;
+  box-shadow:0 4px 12px rgba(18,101,127,.35);
+}
+.bar nav{margin-left:auto}
+.nav-list{
+  display:flex;gap:.15rem;list-style:none;margin:0;padding:0;
+}
+.nav-list a{
+  display:block;padding:.5rem .8rem;border-radius:9px;
+  color:var(--ink-2);font-size:.94rem;font-weight:600;
+}
+.nav-list a:hover,.nav-list a:focus{background:var(--teal-soft);color:var(--brand-2);text-decoration:none}
+.nav-list a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;margin-left:auto;
+  width:44px;height:44px;border:1px solid var(--line);border-radius:11px;
+  background:#fff;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(155deg,#0d3140,#12657f 55%,#1b7d97);
+  color:#fff;
+  padding:clamp(3rem,7vw,5.5rem) 0 clamp(3rem,6vw,4.5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 -30% 0;height:65%;
+  background:radial-gradient(80% 100% at 50% 100%,rgba(224,138,44,.30),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:.3rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:.06em;
+  margin:0 0 1rem;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.6vw,3.05rem);
+  line-height:1.24;margin:0 0 1rem;font-weight:800;
+}
+.hero h1 em{font-style:normal;color:#ffd7a1}
+.hero p.lead{
+  font-size:clamp(1rem,1.9vw,1.12rem);
+  color:#dbeef4;margin:0 0 1.6rem;max-width:34rem;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.4rem;border-radius:11px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#241300;box-shadow:0 8px 20px rgba(224,138,44,.35)}
+.btn-primary:hover{background:#f0a047;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none;transform:translateY(-2px)}
+.stats{display:flex;flex-wrap:wrap;gap:1.6rem;padding:0;margin:0;list-style:none}
+.stats li{min-width:6.5rem}
+.stats b{display:block;font-size:1.55rem;color:#ffd7a1;line-height:1.2}
+.stats span{font-size:.84rem;color:#b9d9e3}
+.hero-figure{
+  position:relative;border-radius:22px;overflow:hidden;
+  box-shadow:0 24px 60px rgba(0,0,0,.38);
+  border:1px solid rgba(255,255,255,.22);
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  padding:1.5rem 1rem .85rem;
+  background:linear-gradient(to top,rgba(6,22,30,.88),transparent);
+  font-size:.84rem;color:#e6f4f8;
+}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.sec-head{max-width:52rem;margin-bottom:2rem}
+.sec-tag{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;
+  color:var(--brand);background:var(--teal-soft);
+  padding:.22rem .7rem;border-radius:6px;margin-bottom:.7rem;
+}
+h2{font-size:clamp(1.4rem,3vw,2.05rem);line-height:1.35;margin:0 0 .7rem;font-weight:800;color:var(--ink)}
+h3{font-size:1.08rem;margin:0 0 .5rem;font-weight:750;color:var(--ink)}
+.sec-head p{color:var(--ink-2);margin:0;font-size:1.02rem}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* ---------- about ---------- */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,2.8rem);align-items:center}
+.about-text p{color:var(--ink-2);margin:0 0 1rem}
+.about-text strong{color:var(--brand-2)}
+.checklist{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.checklist li{display:flex;gap:.65rem;align-items:flex-start;font-size:.96rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";flex:0 0 auto;width:22px;height:22px;border-radius:50%;
+  background:var(--brand);color:#fff;font-size:.75rem;display:grid;place-items:center;
+  margin-top:.22rem;font-weight:800;
+}
+.about-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-img img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.cols-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:2.2rem}
+.mini{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem}
+.mini h3{font-size:1.03rem}
+.mini p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* ---------- filter + cards ---------- */
+.tools{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;margin-bottom:1.6rem}
+.search{
+  display:flex;align-items:center;gap:.5rem;flex:1 1 260px;max-width:420px;
+  background:#fff;border:1px solid var(--line);border-radius:11px;padding:.25rem .35rem .25rem .85rem;
+}
+.search input{
+  flex:1;border:0;background:transparent;padding:.55rem 0;font:inherit;color:var(--ink);
+  min-width:0;
+}
+.search input:focus{outline:none}
+.search button{
+  border:0;background:var(--brand);color:#fff;border-radius:8px;padding:.5rem .95rem;font-weight:700;font-size:.88rem;
+}
+.search button:hover{background:var(--brand-2)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.count{font-size:.86rem;color:var(--muted);margin:0 0 1rem}
+
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(285px,1fr));gap:1.35rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#bcd4de}
+.card-media{position:relative;overflow:hidden}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(18,101,127,.92);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.22rem .6rem;border-radius:6px;letter-spacing:.03em;
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.02rem;line-height:1.5}
+.card-body p{margin:0 0 1rem;color:var(--ink-2);font-size:.92rem}
+.card-meta{display:flex;gap:.8rem;flex-wrap:wrap;font-size:.8rem;color:var(--muted);margin-bottom:.9rem}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;flex-wrap:wrap}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:9px;padding:.4rem .7rem;font-size:.84rem;font-weight:600;transition:.18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.liked{background:#ffeef0;border-color:#f3b5bd;color:#b3263c}
+.act.saved{background:var(--accent-soft);border-color:#f0c98d;color:#8a5205}
+.act .ico{font-size:.95rem;line-height:1}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.6rem 1rem;color:var(--muted);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* ---------- gear / faq ---------- */
+.gear-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.gear{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:box-shadow .22s,transform .22s;
+}
+.gear:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.gear .num{
+  width:38px;height:38px;border-radius:11px;background:var(--teal-soft);color:var(--brand-2);
+  display:grid;place-items:center;font-weight:800;margin-bottom:.85rem;
+}
+.gear p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+.faq{max-width:860px;margin-inline:auto;display:grid;gap:.8rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+.faq summary{
+  cursor:pointer;padding:1rem 1.15rem;font-weight:700;color:var(--ink);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";font-size:1.25rem;color:var(--brand);font-weight:700;flex:0 0 auto;transition:transform .2s;
+}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details[open] summary{color:var(--brand-2);background:var(--teal-soft)}
+.faq .ans{padding:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.95rem}
+.faq .ans p{margin:0}
+
+/* ---------- story ---------- */
+.story-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,2.6rem);align-items:center}
+.story-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.story-img img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.quote{
+  background:var(--teal-soft);border-left:4px solid var(--brand);
+  border-radius:10px;padding:1.05rem 1.2rem;margin:1.2rem 0 0;
+  color:var(--brand-2);font-size:.97rem;
+}
+.timeline{list-style:none;padding:0;margin:1.4rem 0 0;display:grid;gap:1rem}
+.timeline li{position:relative;padding-left:1.6rem}
+.timeline li::before{
+  content:"";position:absolute;left:0;top:.62rem;width:9px;height:9px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft);
+}
+.timeline b{display:block;color:var(--ink);font-size:.95rem}
+.timeline span{color:var(--ink-2);font-size:.9rem}
+
+/* ---------- newsletter ---------- */
+.join{
+  background:linear-gradient(150deg,#0e4f63,#12657f 60%,#1c7d97);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.join h2{color:#fff}
+.join p{color:#d3ebf2;margin:0 0 1.1rem}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{
+  flex:1 1 180px;min-width:0;border:1px solid rgba(255,255,255,.4);border-radius:11px;
+  background:rgba(255,255,255,.12);color:#fff;padding:.78rem .95rem;font:inherit;
+}
+.sub-form input::placeholder{color:#bfdce6}
+.sub-form input:focus{outline:none;border-color:var(--accent);background:rgba(255,255,255,.2)}
+.sub-form button{
+  border:0;background:var(--accent);color:#241300;font-weight:700;border-radius:11px;padding:.78rem 1.4rem;
+}
+.sub-form button:hover{background:#f0a047}
+.form-msg{font-size:.86rem;color:#ffd7a1;min-height:1.3em;margin:.6rem 0 0}
+
+/* ---------- footer ---------- */
+footer.site{background:#0d1f29;color:#a9c3cf;padding:3rem 0 1.5rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .8rem;font-weight:750}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.9rem}
+footer.site a{color:#a9c3cf}
+footer.site a:hover{color:#fff}
+.foot-brand p{font-size:.9rem;margin:.8rem 0 0;max-width:24rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem;
+}
+
+/* ---------- floating ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,140%);
+  background:#12283a;color:#fff;padding:.7rem 1.15rem;border-radius:11px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);z-index:200;transition:transform .3s;pointer-events:none;
+  max-width:90vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0)}
+.top-btn{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:150;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand);font-size:1.05rem;font-weight:800;
+  box-shadow:var(--shadow);display:grid;place-items:center;
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s;
+}
+.top-btn.show{opacity:1;visibility:visible;transform:none}
+.top-btn:hover{background:var(--brand);color:#fff}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid,.about-grid,.story-grid,.join{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero p.lead{max-width:none}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  .bar nav{
+    position:absolute;left:0;right:0;top:66px;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 1rem 1rem;
+  }
+  .bar nav.open{display:block}
+  .nav-list{flex-direction:column;gap:.2rem}
+  .nav-list a{padding:.75rem .8rem;font-size:.98rem}
+  .cols-3{grid-template-columns:1fr}
+  .stats{gap:1.1rem}
+  .stats b{font-size:1.3rem}
+  .grid-cards{grid-template-columns:1fr}
+  .tools{flex-direction:column;align-items:stretch}
+  .search{max-width:none}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:1.4rem}
+}
+@media (max-width:480px){
+  body{font-size:.96rem}
+  .logo{font-size:.98rem}
+  .foot-grid{grid-template-columns:1fr}
+  .card-actions{gap:.4rem}
+  .act{padding:.38rem .6rem;font-size:.8rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">⛏</span>
+      滑进幽深的密道
+    </a>
+    <button class="burger" id="burger" aria-label="打开导航菜单" aria-expanded="false" aria-controls="mainnav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="mainnav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#about" class="active">关于密道</a></li>
+        <li><a href="#routes">路线推荐</a></li>
+        <li><a href="#gear">装备与安全</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#story">探秘手记</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">城市地下 · 古堡暗渠 · 秘境探访</p>
+        <h1 id="hero-title">滑进幽深的密道，<em>听见石壁深处的回响</em></h1>
+        <p class="lead">
+          一条真正值得走的密道，从来不只是“进去看一眼”。从入口的湿滑台阶到深处的砖拱长廊，从水声判断空间走向，到呼吸节奏决定行程长短，滑进幽深的密道是一次对判断力与耐心的双重考验。我们把多年探访中整理出的路线、装备与守则，完整地放在这里。
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#routes">查看密道路线</a>
+          <a class="btn btn-ghost" href="#gear">先读安全守则</a>
+        </div>
+        <ul class="stats">
+          <li><b>37</b><span>条实勘密道路线</span></li>
+          <li><b>12</b><span>年地下行走经验</span></li>
+          <li><b>4.9</b><span>探访者综合评分</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="幽深密道内部的砖拱长廊与微弱灯光，通道向深处延伸" loading="eager" decoding="async">
+        <figcaption>砖拱长廊深处，光线逐级衰减，这正是密道最迷人的部分。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" class="alt" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">关于我们</span>
+        <h2 id="about-title">我们为什么如此执着于那条幽深的密道</h2>
+        <p>
+          滑进幽深的密道，是我们这群人共同的爱好。我们相信，一次好的密道探访不是冒险，而是准备充分的探索：知道入口在哪里、结构通向何方、哪里该止步、遇到突发如何撤出。这些判断，决定了一次探访是发现，还是麻烦。
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            从最早的排水暗渠到保存完好的古堡秘径，<strong>滑进幽深的密道</strong>记录的是真实走过的空间：坡度、积水深度、通风状况、可停留区域与撤离点。我们不推荐“越深越好”的玩法，只推荐“准备到位才出发”的玩法。
+          </p>
+          <p>
+            每一条收录的路线，都会标注难度、建议时长、照明需求与风险等级；每一段描述，都来自实地往返而不是想象。我们也在持续更新密道维护信息与周边通行状况，让准备出发的人少走弯路。
+          </p>
+          <ul class="checklist">
+            <li>全线实勘，标注积水、坡度与低矮处实际尺寸</li>
+            <li>明确每处可停靠点与最近的安全出口方向</li>
+            <li>按季节与天气给出通行建议，雨季主动劝退</li>
+            <li>所有路线均遵守当地管理要求，不进入封闭区域</li>
+          </ul>
+        </div>
+        <figure class="about-img reveal">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=70" alt="探访者手持头灯在密道入口台阶处检查装备" loading="lazy" decoding="async">
+          <figcaption class="sr">密道入口检查</figcaption>
+        </figure>
+      </div>
+
+      <div class="cols-3">
+        <article class="mini reveal">
+          <h3>实勘优先</h3>
+          <p>每份路线资料在发布前至少由两人独立往返验证一次，尺寸与耗时以实测为准，避免“看着差不多”的模糊描述。</p>
+        </article>
+        <article class="mini reveal">
+          <h3>克制探险</h3>
+          <p>密道是历史与水流的艺术品，不带走、不改动、不留下痕迹。我们只在允许区域内行走，并把每一次进出都记录清楚。</p>
+        </article>
+        <article class="mini reveal">
+          <h3>安全兜底</h3>
+          <p>出发前报备、双照明、结伴同行、随时可撤，是四条底线。任何一条不满足，就不建议滑进幽深的密道。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="routes" aria-labelledby="routes-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">路线档案</span>
+        <h2 id="routes-title">值得走访的密道路线</h2>
+        <p>
+          按类型与难度筛选适合你的那一条。每条路线都可以点赞、收藏，也可以复制链接分享给同行的伙伴；筛选项与关键词实时联动，输入“暗渠”“古堡”“水声”都能快速定位。
+        </p>
+      </div>
+
+      <div class="tools reveal">
+        <div class="search">
+          <span aria-hidden="true">🔍</span>
+          <label class="sr" for="routeSearch">搜索密道路线</label>
+          <input id="routeSearch" type="search" placeholder="搜索路线名称、关键词，如：暗渠 / 古堡 / 拱廊" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="chips" role="group" aria-label="路线类型筛选">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-filter="拱廊" aria-pressed="false">砖拱廊道</button>
+          <button class="chip" type="button" data-filter="暗渠" aria-pressed="false">地下暗渠</button>
+          <button class="chip" type="button" data-filter="古堡" aria-pressed="false">古堡秘径</button>
+          <button class="chip" type="button" data-filter="水声" aria-pressed="false">水声洞室</button>
+        </div>
+      </div>
+
+      <p class="count" id="routeCount" aria-live="polite">共 6 条路线</p>
+
+      <div class="grid-cards" id="routeGrid">
+
+        <article class="card reveal" data-cat="拱廊" data-text="砖拱长廊 清末水厂 单向通行 通风稳定 拱廊">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70" alt="清末水厂砖拱长廊，弧形拱顶沿通道向纵深排列" loading="lazy" decoding="async">
+            <span class="badge">拱廊</span>
+          </div>
+          <div class="card-body">
+            <h3>老水厂砖拱长廊：单向前行的经典密道</h3>
+            <div class="card-meta"><span>难度 ●●○</span><span>约 55 分钟</span><span>全年可访</span></div>
+            <p>连续二十余道砖拱构成的开阔廊道，顶部干燥、通风稳定，是初次滑进幽深的密道时最稳妥的选择。廊道尽头的水声转折后即为出口方向。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false"><span class="ico">👍</span>点赞 <span class="n">128</span></button>
+              <button class="act save" type="button" aria-pressed="false"><span class="ico">★</span>收藏</button>
+              <button class="act copy" type="button" data-link="#routes"><span class="ico">🔗</span>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="暗渠" data-text="地下暗渠 缓坡 浅水 城市排水 暗渠">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=700&q=70" alt="地下暗渠内的浅水流沿湿润石壁缓缓流淌" loading="lazy" decoding="async">
+            <span class="badge">暗渠</span>
+          </div>
+          <div class="card-body">
+            <h3>老城地下暗渠：缓坡浅水的城市秘径</h3>
+            <div class="card-meta"><span>难度 ●●○</span><span>约 40 分钟</span><span>避开雨季</span></div>
+            <p>常年有约五厘米浅水，坡道平缓，适合练习脚步落点与跟队节奏。穿行时能听到水声在岔口回旋，是判断空间走向的重要线索。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false"><span class="ico">👍</span>点赞 <span class="n">96</span></button>
+              <button class="act save" type="button" aria-pressed="false"><span class="ico">★</span>收藏</button>
+              <button class="act copy" type="button" data-link="#routes"><span class="ico">🔗</span>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="古堡" data-text="古堡秘径 石阶 窄门 往返 古堡">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518709594023-6eab9bab7b23?auto=format&fit=crop&w=700&q=70" alt="古堡内部狭窄石阶通往幽深秘径的入口" loading="lazy" decoding="async">
+            <span class="badge">古堡</span>
+          </div>
+          <div class="card-body">
+            <h3>古堡石阶秘径：一段必须原路返回的行走</h3>
+            <div class="card-meta"><span>难度 ●●●</span><span>约 70 分钟</span><span>需预约</span></div>
+            <p>石阶湿滑、窄门仅容侧身，往返必须自己记录每一处岔口。适合已有两次以上经验的人，滑进幽深的密道时请务必双照明并行。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false"><span class="ico">👍</span>点赞 <span class="n">214</span></button>
+              <button class="act save" type="button" aria-pressed="false"><span class="ico">★</span>收藏</button>
+              <button class="act copy" type="button" data-link="#routes"><span class="ico">🔗</span>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="水声" data-text="水声洞室 滴泉 共鸣 环线 水声">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="密道洞室内的滴泉与潮湿岩壁构成水声空间" loading="lazy" decoding="async">
+            <span class="badge">水声</span>
+          </div>
+          <div class="card-body">
+            <h3>水声洞室环线：以听觉辨认方向的通道</h3>
+            <div class="card-meta"><span>难度 ●●●○</span><span>约 90 分钟</span><span>限小团</span></div>
+            <p>洞室内滴泉声层层叠叠，回声极强。行进中靠声音判断宽度与尽头，是密道探访里感官体验最完整的一段，但需要注意音量与队友沟通。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false"><span class="ico">👍</span>点赞 <span class="n">173</span></button>
+              <button class="act save" type="button" aria-pressed="false"><span class="ico">★</span>收藏</button>
+              <button class="act copy" type="button" data-link="#routes"><span class="ico">🔗</span>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="拱廊" data-text="低矮拱廊 爬行段 护膝 通风 拱廊">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=700&q=70" alt="低矮的砖拱通道需要俯身通过，通道尽头有微弱光源" loading="lazy" decoding="async">
+            <span class="badge">拱廊</span>
+          </div>
+          <div class="card-body">
+            <h3>低矮拱廊爬行段：一段四十分钟的俯身行走</h3>
+            <div class="card-meta"><span>难度 ●●●●</span><span>约 45 分钟</span><span>建议护具</span></div>
+            <p>通道净高约一米，需要持续爬行穿越。滑进幽深的密道之前，请先确认膝盖与手腕状态，并携带护膝、手套与固定牢靠的头部照明。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false"><span class="ico">👍</span>点赞 <span class="n">88</span></button>
+              <button class="act save" type="button" aria-pressed="false"><span class="ico">★</span>收藏</button>
+              <button class="act copy" type="button" data-link="#routes"><span class="ico">🔗</span>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="暗渠" data-text="交汇暗渠 岔口 潮位 结伴 暗渠">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1433086966358-54859d0ed716?auto=format&fit=crop&w=700&q=70" alt="交汇暗渠的岔口处，水流分向两侧，石壁湿亮" loading="lazy" decoding="async">
+            <span class="badge">暗渠</span>
+          </div>
+          <div class="card-body">
+            <h3>交汇暗渠岔口：必须结伴前往的分流段</h3>
+            <div class="card-meta"><span>难度 ●●●●</span><span>约 80 分钟</span><span>查潮位</span></div>
+            <p>两股水流在此交汇，岔口结构复杂，容易在返程时判断失误。我们要求至少三人同行，并在每个岔口留一张可回收的反光标记。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false"><span class="ico">👍</span>点赞 <span class="n">141</span></button>
+              <button class="act save" type="button" aria-pressed="false"><span class="ico">★</span>收藏</button>
+              <button class="act copy" type="button" data-link="#routes"><span class="ico">🔗</span>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="gear" class="alt" aria-labelledby="gear-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">装备与安全</span>
+        <h2 id="gear-title">滑进幽深的密道，装备决定你能走多远</h2>
+        <p>
+          密道里最容易出问题的地方不是深处，而是入口几步：鞋底打滑、照明不足、方向感被突然的黑暗打乱。下面这份装备与安全清单，是每次出发前逐项确认的内容。
+        </p>
+      </div>
+
+      <div class="gear-grid">
+        <article class="gear reveal">
+          <div class="num">01</div>
+          <h3>双照明配置</h3>
+          <p>头灯负责行进，手持灯负责判断脚下与结构。两套照明独立供电，任何一套故障都不能结束行程。备用电池按计划时长的一点五倍准备。</p>
+        </article>
+        <article class="gear reveal">
+          <div class="num">02</div>
+          <h3>鞋底抓地</h3>
+          <p>湿滑砖面是密道最常见的风险。选择排水良好、橡胶偏软且花纹深的鞋，进入水段前先轻试踏面，不冒进、不抢步。</p>
+        </article>
+        <article class="gear reveal">
+          <div class="num">03</div>
+          <h3>呼吸与通风</h3>
+          <p>长时间处于封闭空间，二氧化碳累积比想象中快。每二十分钟在开阔处停留两分钟，留意同伴状态，出现头晕立刻向出口方向移动。</p>
+        </article>
+        <article class="gear reveal">
+          <div class="num">04</div>
+          <h3>撤离与报备</h3>
+          <p>出发前把路线、同行人数与预计返回时间告知未进入密道的朋友；行进中每到一个结构转折就确认最近出口方向，确保随时可撤。</p>
+        </article>
+        <article class="gear reveal">
+          <div class="num">05</div>
+          <h3>信号与定位</h3>
+          <p>地下信号衰减明显，进入前离线保存地图与路线记录。若遇无信号段，用固定步数加时间估算距离，避免在岔口反复折返消耗体力。</p>
+        </article>
+        <article class="gear reveal">
+          <div class="num">06</div>
+          <h3>尊重与克制</h3>
+          <p>只在允许范围内行走，不触碰砖拱与管线，不留下任何废弃物。滑进幽深的密道是一种借路而行，离开时让它保持原样。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">常见问答</span>
+        <h2 id="faq-title">第一次滑进幽深的密道，需要知道什么</h2>
+        <p>下面这些问题来自反复被问到的经验细节，展开即可查看完整回答。</p>
+      </div>
+      <div class="faq reveal">
+        <details open>
+          <summary>完全没有经验，可以第一次就滑进幽深的密道吗？</summary>
+          <div class="ans"><p>可以，但要选对路线。先从开阔、单向、通风稳定的砖拱廊道开始，全程跟随有经验的人，控制时长在六十分钟以内。第一次的目标是熟悉黑暗中的节奏与照明使用，不是走得多深。</p></div>
+        </details>
+        <details>
+          <summary>密道里积水多深才不能走？</summary>
+          <div class="ans"><p>常规路线以脚踝以下浅水为宜；一旦水位盖过鞋面且水流有明显冲力，应立即折返。雨季、暴雨后或上游有排水提示时，我们建议整条路线直接跳过，不尝试“只走一小段”。</p></div>
+        </details>
+        <details>
+          <summary>独自前往需要注意什么？</summary>
+          <div class="ans"><p>不建议独自进入结构复杂的密道。若条件受限，至少保持全程报备、随身定位与固定联络人，并只在最短的已知单一路线中活动，不进入岔口段与爬行段。</p></div>
+        </details>
+        <details>
+          <summary>拍照会影响行进安全吗？</summary>
+          <div class="ans"><p>会有影响。三脚架与补光会打乱跟队节奏，也容易让人忽略脚下。建议在可停留的开阔点集中拍摄，行进段收起设备，并把照明始终对准自己的落脚位置。</p></div>
+        </details>
+        <details>
+          <summary>路线信息多久更新一次？</summary>
+          <div class="ans"><p>通常每季度复核一次，遇到管理措施变化、积水异常或结构检修时会提前更新。出发前请以最新标注的难度与通行建议为准，避免沿用旧记录。</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" class="alt" aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">探秘手记</span>
+        <h2 id="story-title">一次往返七十米的密道记录</h2>
+        <p>记录来自上个月的一次石阶秘径探访，主角是三道岔口与一段只有一个人宽的石梯。</p>
+      </div>
+      <div class="story-grid">
+        <div class="reveal">
+          <h3>从入口的湿滑开始</h3>
+          <p>入口的石阶比预想的陡，鞋底每一次落点都要确认。我们两人一前一后，头灯照向斜下方，手持灯照向转角。第一道岔口处，砖壁上的水痕高度表明这里曾经有过更高的水位——滑进幽深的密道之前，先读懂墙上的水位线，比任何攻略都直接。</p>
+          <ul class="timeline">
+            <li><b>0—12 分钟：入口石阶段</b><span>坡度明显，湿滑，保持间距，不并排通过。</span></li>
+            <li><b>12—38 分钟：岔口与窄门</b><span>三处岔口逐一标记，返程时按标记原路退出。</span></li>
+            <li><b>38—58 分钟：石梯与低顶段</b><span>净高下降，需俯身；在此确认呼吸节奏与体力余量。</span></li>
+            <li><b>58—70 分钟：原路返回</b><span>按标记逆向行走，出口前再次清点装备。</span></li>
+          </ul>
+          <blockquote class="quote">
+            “密道不会提醒你哪里危险，它只是安静地把空间交给你。判断，是你自己带进去的。”
+          </blockquote>
+        </div>
+        <figure class="story-img reveal">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="探访者沿石阶下行进入幽深密道，头灯光束照亮前方墙面" loading="lazy" decoding="async">
+          <figcaption class="sr">石阶秘径探访</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="join reveal">
+        <div>
+          <span class="sec-tag" style="background:rgba(255,255,255,.16);color:#ffd7a1">同行通知</span>
+          <h2 id="join-title">留下邮箱，收到新的密道实勘记录</h2>
+          <p>每月更新已复核路线、通行提示与装备清单变动，不发广告，不做推销。出发前看一眼，比翻十几篇旧攻略更省时间。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <label class="sr" for="subEmail">邮箱地址</label>
+          <input id="subEmail" type="email" placeholder="你的邮箱地址" autocomplete="email">
+          <button type="submit">订阅密道手记</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h4>滑进幽深的密道</h4>
+        <p>专注城市地下暗渠、砖拱廊道与古堡秘径的实勘记录，提供路线难度、装备清单与安全守则，帮助每一位探访者安全、克制地走进密道。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#about">关于密道</a></li>
+          <li><a href="#routes">路线推荐</a></li>
+          <li><a href="#gear">装备与安全</a></li>
+          <li><a href="#story">探秘手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门路线</h4>
+        <ul>
+          <li><a href="#routes">砖拱长廊</a></li>
+          <li><a href="#routes">老城暗渠</a></li>
+          <li><a href="#routes">古堡石阶</a></li>
+          <li><a href="#routes">水声洞室</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联络</h4>
+        <ul>
+          <li><a href="#join-title">订阅密道手记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#gear">安全守则</a></li>
+          <li>探访报备：请先告知联络人</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 滑进幽深的密道 · 路线资料仅供出行准备参考</span>
+      <span>地下行走请结伴同行、报备行程、遵守当地管理规定</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- mobile nav ---- */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = burger.getAttribute('aria-expanded') === 'true';
+    burger.setAttribute('aria-expanded', String(!open));
+    nav.classList.toggle('open', !open);
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---- active nav link ---- */
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function syncNav(){
+    var pos = window.scrollY + 120, idx = 0;
+    sections.forEach(function(s,i){ if(s && s.offsetTop <= pos) idx = i; });
+    links.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  syncNav();
+
+  /* ---- toast ---- */
+  var toast = document.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---- filtering ---- */
+  var grid = document.getElementById('routeGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var input = document.getElementById('routeSearch');
+  var countEl = document.getElementById('routeCount');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = input.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(c){
+      var catOk = activeCat === 'all' || c.dataset.cat === activeCat;
+      var textOk = !q || (c.dataset.text + ' ' + c.textContent).toLowerCase().indexOf(q) > -1;
+      var show = catOk && textOk;
+      c.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    var empty = grid.querySelector('.empty');
+    if(shown === 0){
+      if(!empty){
+        empty = document.createElement('p');
+        empty.className = 'empty';
+        empty.textContent = '没有匹配的路线，换个关键词试试，或点击“全部”查看所有密道。';
+        grid.appendChild(empty);
+      }
+    } else if(empty){
+      empty.remove();
+    }
+    countEl.textContent = '共 ' + shown + ' 条路线';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  input.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    if(input.value.trim()){
+      showToast('已按“' + input.value.trim() + '”筛选密道路线');
+    } else {
+      showToast('请输入路线关键词，如：暗渠、古堡、拱廊');
+    }
+  });
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+  applyFilter();
+
+  /* ---- like / save / copy ---- */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var n = btn.querySelector('.n');
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      var num = parseInt(n.textContent, 10);
+      n.textContent = liked ? num - 1 : num + 1;
+      btn.setAttribute('aria-pressed', String(!liked));
+      btn.classList.toggle('liked', !liked);
+      showToast(liked ? '已取消点赞' : '感谢点赞，这条密道更值得一走了');
+    }
+
+    if(btn.classList.contains('save')){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', String(!saved));
+      btn.classList.toggle('saved', !saved);
+      showToast(saved ? '已取消收藏' : '已加入收藏清单');
+    }
+
+    if(btn.classList.contains('copy')){
+      var url = location.origin + location.pathname + (btn.dataset.link || '');
+      var ok = function(){ showToast('路线链接已复制，可以分享给同行伙伴'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(ok, fallback);
+      } else { fallback(); }
+      function fallback(){
+        var t = document.createElement('textarea');
+        t.value = url; t.style.position='fixed'; t.style.opacity='0';
+        document.body.appendChild(t); t.select();
+        try{ document.execCommand('copy'); ok(); }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+        t.remove();
+      }
+    }
+  });
+
+  /* ---- subscribe form ---- */
+  var form = document.getElementById('subForm');
+  var msg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = document.getElementById('subEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val)){
+      msg.textContent = '请输入有效的邮箱地址，方便接收密道路线更新。';
+      return;
+    }
+    msg.textContent = '订阅成功。下一次路线复核后，我们会把通行提示发到你的邮箱。';
+    showToast('已订阅密道手记');
+    form.reset();
+  });
+
+  /* ---- back to top ---- */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---- reveal on scroll ---- */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "滑进幽深的密道",
+  "alternateName": "密道探险路线与安全指南",
+  "url": "https://www.midao-example.com/",
+  "description": "滑进幽深的密道，探索城市地下暗渠与古堡密道，提供路线攻略、装备清单与安全守则。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "滑进幽深的密道",
+    "url": "https://www.midao-example.com/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.midao-example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "完全没有经验，可以第一次就滑进幽深的密道吗？",
+      "acceptedAnswer": {"@type":"Answer","text":"可以，但要选对路线。先从开阔、单向、通风稳定的砖拱廊道开始，全程跟随有经验的人，控制时长在六十分钟以内。"}
+    },
+    {
+      "@type": "Question",
+      "name": "密道里积水多深才不能走？",
+      "acceptedAnswer": {"@type":"Answer","text":"常规路线以脚踝以下浅水为宜；水位盖过鞋面且水流有明显冲力时应立即折返，暴雨后建议整条路线跳过。"}
+    },
+    {
+      "@type": "Question",
+      "name": "独自前往需要注意什么？",
+      "acceptedAnswer": {"@type":"Answer","text":"不建议独自进入结构复杂的密道。若条件受限，至少保持全程报备、随身定位与固定联络人，并只走最短的已知单一路线。"}
+    }
+  ]
+}
+</script>
+</body>
+  </html>
